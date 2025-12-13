@@ -1,0 +1,60 @@
+/* Smooth center-card effect for Testimonials slider */
+.testimonial-swiper .swiper-wrapper {
+  align-items: stretch;
+}
+
+.testimonial-swiper .swiper-slide {
+  display: flex;
+  justify-content: center;
+  transition:
+    opacity 0.35s ease,
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+  opacity: 0.4;
+  transform: translateY(14px) scale(0.94);
+}
+
+/* Main focused card */
+.testimonial-swiper .swiper-slide-active {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* Neighbour cards – slightly raised */
+.testimonial-swiper .swiper-slide-next,
+.testimonial-swiper .swiper-slide-prev {
+  opacity: 0.75;
+  transform: translateY(8px) scale(0.97);
+}
+
+/* Pagination dots */
+.testimonial-swiper .swiper-pagination-bullet {
+  width: 7px;
+  height: 7px;
+  background: #d0d7f0;
+  opacity: 1;
+  margin: 0 4px !important;
+  transition: transform 0.25s ease, background-color 0.25s ease;
+}
+
+.testimonial-swiper .swiper-pagination-bullet-active {
+  transform: scale(1.4);
+  background: #fb923c;
+}
+
+/* Navigation arrows (keep them soft & subtle) */
+.testimonial-swiper .swiper-button-prev,
+.testimonial-swiper .swiper-button-next {
+  color: #cbd5e1;
+  width: 34px;
+  height: 34px;
+}
+
+.testimonial-swiper .swiper-button-prev::after,
+.testimonial-swiper .swiper-button-next::after {
+  font-size: 18px;
+}
+
+.testimonial-swiper .swiper-button-disabled {
+  opacity: 0;
+}
